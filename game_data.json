@@ -1,0 +1,41 @@
+{
+    "score": 79079,
+    "totalClicks": 1149,
+    "clickPower": 2699,
+    "autoClicker": 128,
+    "units": {
+        "mouse": 14,
+        "cat": 3,
+        "doge": 5,
+        "pepe": 1,
+        "gigachad": 8,
+        "simp": 2
+    },
+    "upgrades": {
+        "gloves": 7,
+        "keyboard": 6,
+        "mousepad": 15,
+        "coffee": 4,
+        "energy": 8,
+        "godhand": 7
+    },
+    "chaosLevel": 634,
+    "Achievements": {
+        "1": "\ud83d\udc46 \uccab \ud074\ub9ad! \uc774\uc81c\ubd80\ud130volution!"
+    },
+    "lastSave": 1777093104,
+    "achievements": {
+        "1": "\ud83d\udc46 \uccab \ud074\ub9ad! \uc774\uc81c\ubd80\ud130volution!",
+        "100": "\ud83d\udcaf 100!",
+        "1000": "\ud83e\uddee 1000!"
+    },
+    "theme": {
+        "bg": "",
+        "char": "",
+        "ui": "images\/ui\/panel2.png",
+        "unit_panel": "",
+        "buy_panel": "images\/ui\/panel.jpg",
+        "score_panel": "",
+        "stats_panel": ""
+    }
+}
